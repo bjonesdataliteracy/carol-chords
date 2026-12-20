@@ -1,0 +1,54 @@
+# Source: cardinote/christmas-chords-lyrics src/Auld-Lang-Syne.txt (MIT), reviewed and edited. See catalog.json.
+{title: Auld Lang Syne}
+{subtitle: Words Robert Burns, 1788 · Traditional Scottish melody}
+{key: G}
+
+{start_of_verse: Verse 1}
+Should [G]old acquaintance [D]be forgot,
+And [Em]never [G]brought to [C]mind?
+Should [G]old acquaintance [D]be forgot,
+And [Em]days of [C]auld [D]lang [G]syne?
+{end_of_verse}
+
+{start_of_chorus: Chorus}
+For [G]auld lang [D]syne, my dear,
+For [G]auld lang [C]syne,
+We'll [G]take a cup of [D]kindness yet,
+For [Em]days of [C]auld [D]lang [G]syne.
+{end_of_chorus}
+
+{start_of_verse: Verse 2}
+And [G]surely you'll buy [D]your pint cup,
+And [Em]surely [G]I'll buy [C]mine!
+And we'll [G]take a cup o' [D]kindness yet,
+For [Em]days of [C]auld [D]lang [G]syne.
+{end_of_verse}
+
+{repeat: Chorus}
+
+{start_of_verse: Verse 3}
+We [G]two have run a[D]bout the slopes,
+And [Em]picked the [G]daisies [C]fine;
+But we've [G]wandered many a [D]weary foot
+Since [Em]days of [C]auld [D]lang [G]syne.
+{end_of_verse}
+
+{repeat: Chorus}
+
+{start_of_verse: Verse 4}
+We [G]two have paddled [D]in the stream,
+From [Em]morning [G]sun till [C]dine;
+But [G]seas between us [D]broad have roared
+Since [Em]days of [C]auld [D]lang [G]syne.
+{end_of_verse}
+
+{repeat: Chorus}
+
+{start_of_verse: Verse 5}
+And [G]there's a hand, my [D]trusty friend,
+And [Em]give's a [G]hand o' [C]thine!
+And we'll [G]take a right good-[D]will draught,
+For [Em]days of [C]auld [D]lang [G]syne.
+{end_of_verse}
+
+{repeat: Chorus}

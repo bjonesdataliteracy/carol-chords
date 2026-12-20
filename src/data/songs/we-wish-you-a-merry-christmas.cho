@@ -1,0 +1,52 @@
+# Source: cardinote/christmas-chords-lyrics src/We-Wish-You-a-Merry-Christmas.txt (MIT), reviewed and edited. See catalog.json.
+{title: We Wish You a Merry Christmas}
+{subtitle: Traditional English}
+{key: G}
+
+{start_of_verse: Verse 1}
+We [G]wish you a merry [C]Christmas,
+We [A7]wish you a merry [D7]Christmas,
+We [B7]wish you a merry [Em]Christmas
+And a [C]happy [D7]New [G]Year!
+{end_of_verse}
+
+{start_of_chorus: Chorus}
+Good [G]tidings we [D]bring
+To [Em]you and [A7]your [D]kin;
+Good [G]tidings for [D]Christmas
+And a [C]happy [D7]New [G]Year!
+{end_of_chorus}
+
+{start_of_verse: Verse 2}
+Now [G]bring us some figgy [C]pudding,
+Now [A7]bring us some figgy [D7]pudding,
+Now [B7]bring us some figgy [Em]pudding,
+And [C]bring some [D7]out [G]here!
+{end_of_verse}
+
+{repeat: Chorus}
+
+{start_of_verse: Verse 3}
+For [G]we all like figgy [C]pudding,
+We [A7]all like figgy [D7]pudding,
+We [B7]all like figgy [Em]pudding,
+So [C]bring some [D7]out [G]here!
+{end_of_verse}
+
+{repeat: Chorus}
+
+{start_of_verse: Verse 4}
+And we [G]won't go until we've [C]got some,
+We [A7]won't go until we've [D7]got some,
+We [B7]won't go until we've [Em]got some,
+So [C]bring some [D7]out [G]here!
+{end_of_verse}
+
+{repeat: Chorus}
+
+{start_of_verse: Verse 1 (reprise)}
+We [G]wish you a merry [C]Christmas,
+We [A7]wish you a merry [D7]Christmas,
+We [B7]wish you a merry [Em]Christmas
+And a [C]happy [D7]New [G]Year!
+{end_of_verse}

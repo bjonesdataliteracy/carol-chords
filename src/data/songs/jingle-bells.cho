@@ -1,0 +1,50 @@
+# Source: cardinote/christmas-chords-lyrics src/Jingle-Bells.txt (MIT), reviewed and edited. See catalog.json.
+{title: Jingle Bells}
+{subtitle: James Lord Pierpont, 1857}
+{key: G}
+
+{start_of_verse: Verse 1}
+[G]Dashing through the snow
+In a one-horse open [C]sleigh,
+[Am]O'er the fields we [D7]go,
+Laughing all the [G]way.
+[G]Bells on bobtail ring,
+Making spirits [C]bright;
+What [Am]fun it is to [D]ride and sing
+[D7]A sleighing song to[G]night!
+{end_of_verse}
+
+{start_of_chorus: Chorus}
+[G]Jingle bells, jingle bells, jingle all the way!
+[C]Oh, what fun it [G]is to ride
+In a [A7]one-horse open [D7]sleigh, hey!
+[G]Jingle bells, jingle bells, jingle all the way!
+[C]Oh, what fun it [G]is to ride
+In a [D7]one-horse open [G]sleigh!
+{end_of_chorus}
+
+{start_of_verse: Verse 2}
+A [G]day or two ago
+I thought I'd take a [C]ride,
+And [Am]soon Miss Fanny [D7]Bright
+Was seated by my [G]side;
+The [G]horse was lean and lank,
+Misfortune seemed his [C]lot;
+He [Am]got into a [D]drifted bank,
+And [D7]then we got up[G]sot.
+{end_of_verse}
+
+{repeat: Chorus}
+
+{start_of_verse: Verse 3}
+[G]Now the ground is white,
+Go it while you're [C]young;
+[Am]Take the girls to[D7]night,
+And sing this sleighing [G]song.
+Just [G]get a bobtailed bay,
+Two-forty as his [C]speed;
+[Am]Hitch him to an [D]open sleigh,
+And [D7]crack! you'll take the [G]lead.
+{end_of_verse}
+
+{repeat: Chorus}
