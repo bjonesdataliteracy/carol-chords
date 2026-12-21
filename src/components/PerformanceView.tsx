@@ -125,6 +125,8 @@ function SectionBlock({
 
 const LEAD_IN_TOP_MS = 5000;
 const LEAD_IN_RESUME_MS = 2000;
+/** Empty space above the first line in scroll mode, as a fraction of the lyrics area's height. */
+const SCROLL_HEADROOM = 0.2;
 
 /* ---------- main view ---------- */
 
@@ -297,7 +299,7 @@ export function PerformanceView(props: Props) {
     if (settings.mode !== 'scroll') return;
     const el = scrollRef.current;
     const target = el?.querySelector<HTMLElement>(`section[data-sec="${anchorSection.current}"]`);
-    if (el && target) el.scrollTop = target.offsetTop - el.offsetTop;
+    if (el && target) el.scrollTop = anchorSection.current === 0 ? 0 : target.offsetTop - el.offsetTop;
   }, [settings.mode]);
 
   const scrollToSection = useCallback(
@@ -306,7 +308,8 @@ export function PerformanceView(props: Props) {
       if (!el) return;
       const secs = [...el.querySelectorAll<HTMLElement>('section[data-sec]')];
       const top = el.scrollTop;
-      const tops = secs.map((s) => s.offsetTop - el.offsetTop);
+      // The first section counts as the very top, so going back to it shows the headroom again.
+      const tops = secs.map((s, i) => (i === 0 ? 0 : s.offsetTop - el.offsetTop));
       let target: number | undefined;
       if (delta > 0) target = tops.find((t) => t > top + 4);
       else target = [...tops].reverse().find((t) => t < top - 4);
@@ -628,6 +631,8 @@ export function PerformanceView(props: Props) {
         ) : (
           <div className="scroller" ref={scrollRef} onScroll={onScroll} tabIndex={-1}>
             <div className="scroll-content" style={{ width: layout.colWidth > 0 ? `${Math.max(layout.colWidth, 0)}px` : undefined }}>
+              {/* Headroom so the first line starts below the top of the screen and stays visible while auto-scroll gets going. */}
+              <div className="scroll-headroom" aria-hidden="true" style={{ height: `${Math.round(stage.h * SCROLL_HEADROOM)}px` }} />
               {sections.map((s, i) => (
                 <SectionBlock key={s.id} section={s} index={i} showChords={settings.showChords} displayChord={displayChord} />
               ))}
