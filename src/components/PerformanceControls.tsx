@@ -164,6 +164,26 @@ export function PerformanceControls(p: ControlsProps) {
   );
 }
 
+/** Minimal controls shown in full screen: scroll mode, auto-scroll and a way out. */
+export function ImmersiveControls(p: ControlsProps) {
+  return (
+    <div className="toolbar toolbar-immersive" role="toolbar" aria-label="Full-screen controls">
+      <Btn
+        onClick={() => p.onMode(p.settings.mode === 'paged' ? 'scroll' : 'paged')}
+        label={p.settings.mode === 'paged' ? 'Switch to continuous scroll' : 'Switch to pages'}
+        title={p.settings.mode === 'paged' ? 'Switch to continuous scroll' : 'Switch to pages'}
+        className="tb-text"
+      >
+        {p.settings.mode === 'paged' ? 'Pages' : 'Scroll'}
+      </Btn>
+      <ScrollGroup {...p} />
+      <Btn onClick={p.onFullscreen} label="Exit full screen" title="Exit full screen (F or Esc)">
+        <Icon name="compress" />
+      </Btn>
+    </div>
+  );
+}
+
 /** Everything in one panel: used on small screens and for capo/help on any screen. */
 export function SettingsPanel(p: ControlsProps & { onHelp: () => void; onClose: () => void }) {
   return (

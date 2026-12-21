@@ -346,9 +346,21 @@ async function checkSong(page, slug, label) {
     await page.keyboard.press('f');
     await page.waitForTimeout(300);
     const immersive = await page.$eval('.perform', (e) => e.classList.contains('immersive'));
-    const toolbar = await page.$('.toolbar');
-    if (!immersive || toolbar) fail('F should enter full screen (or focus mode) and hide the toolbar');
-    else ok('F enters full screen / focus mode and hides the toolbar');
+    const keyControls = await page.$('button[aria-label="Capo up one fret"], button[aria-label="Larger lyrics"]');
+    if (!immersive || keyControls || !(await page.$('.toolbar-immersive'))) fail('F should enter full screen (or focus mode) with only the compact toolbar');
+    else ok('F enters full screen / focus mode with a compact toolbar');
+    // Auto-scroll is controllable from full screen.
+    await page.click('.toolbar-immersive button[aria-label="Switch to continuous scroll"]');
+    await page.waitForSelector('.scroller');
+    await page.click('.toolbar-immersive button[aria-label="Faster auto-scroll"]');
+    await page.click('.toolbar-immersive button[aria-label="Start auto-scroll"]');
+    await page.waitForTimeout(1200);
+    const fsTop = await page.$eval('.scroller', (e) => e.scrollTop);
+    await page.click('.toolbar-immersive button[aria-label="Pause auto-scroll"]');
+    if (!(fsTop > 0)) fail('auto-scroll controls should work in full screen');
+    else ok('play / pause and speed work in full screen');
+    await page.click('.toolbar-immersive button[aria-label="Switch to pages"]');
+    await page.waitForSelector('.page section');
     await page.keyboard.press('PageDown');
     await page.waitForTimeout(50);
     if ((await title()) !== 'Deck the Halls') fail('navigation should work in full screen');

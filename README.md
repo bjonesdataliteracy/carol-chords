@@ -53,7 +53,7 @@ Swiping left or right on a touch screen turns the page.
 
 1. Open the app in Safari or Chrome on the Mac.
 2. **AirPlay:** Control Center → Screen Mirroring → choose the TV. **HDMI:** plug in, then System Settings → Displays → choose the TV → *Use as: Mirror for Built-in Display*.
-3. Press **F** for full screen. The secondary controls hide; arrows, Page Up/Down and Space keep working.
+3. Press **F** for full screen. Key, capo and text controls hide; a small toolbar keeps Pages/Scroll, auto-scroll play/pause and speed, and exit full screen. Arrows, Page Up/Down and Space keep working.
 4. If the text is too large or small on the TV, use **A / A** in the toolbar (or ⚙). The lyrics are sized from the window, so 1280×720 and 1920×1080 look the same, just sharper.
 
 The app does not cast by itself; it relies on the Mac's own mirroring.

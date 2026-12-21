@@ -7,7 +7,7 @@ import { ChordLine } from './ChordLine';
 import { FaintSprig } from './Decor';
 import { Icon } from './Icon';
 import { KeyboardHelp } from './KeyboardHelp';
-import { Btn, PerformanceControls, SettingsPanel } from './PerformanceControls';
+import { Btn, ImmersiveControls, PerformanceControls, SettingsPanel } from './PerformanceControls';
 
 interface Props {
   song: Song;
@@ -553,7 +553,7 @@ export function PerformanceView(props: Props) {
             </span>
           </p>
         </div>
-        {!immersive && <PerformanceControls {...controls} />}
+        {immersive ? <ImmersiveControls {...controls} /> : <PerformanceControls {...controls} />}
       </header>
 
       {settingsOpen && !immersive && (
