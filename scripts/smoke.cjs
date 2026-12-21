@@ -245,6 +245,11 @@ async function checkSong(page, slug, label) {
     const top0 = await page.$eval('.scroller', (e) => e.scrollTop);
     await page.keyboard.press(' ');
     await page.waitForTimeout(1500);
+    const leadText = await page.$eval('.lead-in', (e) => e.textContent).catch(() => '');
+    const topLead = await page.$eval('.scroller', (e) => e.scrollTop);
+    if (!/Scrolling in [345]/.test(leadText) || topLead !== top0) fail(`auto-scroll should count down before moving (${leadText}, ${topLead})`);
+    else ok(`lead-in countdown before scrolling from the top ("${leadText}")`);
+    await page.waitForTimeout(5000);
     const top1 = await page.$eval('.scroller', (e) => e.scrollTop);
     await page.keyboard.press(' ');
     await page.waitForTimeout(300);
@@ -263,7 +268,7 @@ async function checkSong(page, slug, label) {
       el.scrollTop = el.scrollHeight - el.clientHeight - 30;
     });
     await page.keyboard.press(' ');
-    await page.waitForTimeout(3500);
+    await page.waitForTimeout(5500);
     const playing = await page.$eval('.tb-play', (b) => b.getAttribute('aria-pressed'));
     if (playing !== 'false') fail('auto-scroll should stop at the end of the song');
     else ok('auto-scroll stops at the end of the song');
@@ -354,7 +359,7 @@ async function checkSong(page, slug, label) {
     await page.waitForSelector('.scroller');
     await page.click('.toolbar-immersive button[aria-label="Faster auto-scroll"]');
     await page.click('.toolbar-immersive button[aria-label="Start auto-scroll"]');
-    await page.waitForTimeout(1200);
+    await page.waitForTimeout(6500);
     const fsTop = await page.$eval('.scroller', (e) => e.scrollTop);
     await page.click('.toolbar-immersive button[aria-label="Pause auto-scroll"]');
     if (!(fsTop > 0)) fail('auto-scroll controls should work in full screen');

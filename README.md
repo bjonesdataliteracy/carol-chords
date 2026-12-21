@@ -26,7 +26,7 @@ npm run preview    # serve dist/ at http://localhost:4173
 **Performance view**
 - **Header:** title, key (shape key and sounding key when a capo is used), and position ("Setlist song 3 of 18").
 - **Pages mode (default):** each page holds whole verses or choruses, never cut off. A section is split only between complete lines, and only when it alone is taller than the screen. Pages re-flow when the window, text size, chords or key change, keeping your place. Wide screens use two columns when the lines fit.
-- **Scroll mode:** continuous lyrics with optional auto-scroll. It starts paused, the speed is adjustable, and it stops at the end of the song. Nothing moves until you start it, and with *reduce motion* turned on, jumps between sections are instant instead of animated.
+- **Scroll mode:** continuous lyrics with optional auto-scroll. After you press play there is a countdown (5 seconds from the top of a song, 2 seconds when resuming) so you can pick up the guitar. It starts paused, the speed is adjustable, and it stops at the end of the song. Nothing moves until you start it, and with *reduce motion* turned on, jumps between sections are instant instead of animated.
 - **Toolbar:**
   - Key − / + / reset, and capo − / +. The chord shapes stay the same; the header shows e.g. "G shapes · Capo 2 · sounds in A".
   - Lyric size (24–72, default 42; scaled to the screen), chords on/off, Pages/Scroll, full screen, and ⚙ settings.

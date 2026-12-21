@@ -123,6 +123,9 @@ function SectionBlock({
   );
 }
 
+const LEAD_IN_TOP_MS = 5000;
+const LEAD_IN_RESUME_MS = 2000;
+
 /* ---------- main view ---------- */
 
 export function PerformanceView(props: Props) {
@@ -223,6 +226,25 @@ export function PerformanceView(props: Props) {
 
   /* ----- scroll mode ----- */
   const lineHeightPx = lyricPx * (settings.showChords ? 2.25 : 1.45);
+
+  // Lead-in: a short countdown before auto-scroll moves, so the host can pick up the guitar.
+  // Longer from the top of a song, shorter when resuming. Speed changes do not restart it.
+  const scrollStartAt = useRef(0);
+  const [leadIn, setLeadIn] = useState(0);
+  useEffect(() => {
+    if (!playing) {
+      setLeadIn(0);
+      return;
+    }
+    const el = scrollRef.current;
+    const atTop = !el || el.scrollTop < 4;
+    scrollStartAt.current = performance.now() + (atTop ? LEAD_IN_TOP_MS : LEAD_IN_RESUME_MS);
+    const tick = () => setLeadIn(Math.max(0, Math.ceil((scrollStartAt.current - performance.now()) / 1000)));
+    tick();
+    const t = window.setInterval(tick, 200);
+    return () => window.clearInterval(t);
+  }, [playing]);
+
   useEffect(() => {
     if (!playing || settings.mode !== 'scroll') return;
     const el = scrollRef.current;
@@ -232,6 +254,11 @@ export function PerformanceView(props: Props) {
     let raf = 0;
     const pxPerSec = lineHeightPx * settings.scrollSpeed * 0.06;
     const step = (now: number) => {
+      if (now < scrollStartAt.current) {
+        last = now;
+        raf = requestAnimationFrame(step);
+        return;
+      }
       const dt = Math.min(0.1, (now - last) / 1000);
       last = now;
       carry += pxPerSec * dt;
@@ -655,6 +682,11 @@ export function PerformanceView(props: Props) {
         </Btn>
       </footer>
 
+      {playing && leadIn > 0 && settings.mode === 'scroll' && (
+        <div className="lead-in" role="status">
+          Scrolling in {leadIn}…
+        </div>
+      )}
       {toast && (
         <div className="toast" role="status" key={toast.id}>
           {toast.msg}
