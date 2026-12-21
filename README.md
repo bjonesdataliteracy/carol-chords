@@ -20,6 +20,8 @@
 
 **Big lyrics. Gold chords. One laptop, one TV, everyone singing.**
 
+### [▶&nbsp; Open the songbook](https://bjonesdataliteracy.github.io/carol-chords/)
+
 ![Songs](https://img.shields.io/badge/carols-19-F5CF78?style=flat-square&labelColor=10261F)
 ![Public domain](https://img.shields.io/badge/songs-public%20domain-BECBC3?style=flat-square&labelColor=10261F)
 ![Offline](https://img.shields.io/badge/works-offline-BECBC3?style=flat-square&labelColor=10261F)
@@ -45,6 +47,10 @@
 - 🔌 **No accounts, ads, audio, tracking or server.** Everything is bundled, so it keeps working if the Wi-Fi drops
 
 ## Quick start
+
+**Just want to sing?** Open **https://bjonesdataliteracy.github.io/carol-chords/** in Safari or Chrome. Nothing to install.
+
+**Want to run your own copy?**
 
 You need [Node.js](https://nodejs.org) 18 or newer.
 
@@ -137,7 +143,9 @@ The app does not cast by itself; it relies on the Mac's own mirroring.
 
 ## Host it online (optional)
 
-`npm run build` makes plain static files in `dist/` with relative paths, so they work on any static host: Vercel, Netlify, GitHub Pages or any web server. On Vercel, import the repository with the **Vite** preset (build `npm run build`, output `dist`).
+This repo publishes itself to GitHub Pages: `.github/workflows/deploy.yml` runs the tests, builds the app and deploys it every time `main` changes. To do the same on a fork, turn it on once under **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+
+`npm run build` makes plain static files in `dist/` with relative paths, so they also work on any other static host, such as Vercel, Netlify or your own web server.
 
 ## Songs included
 
