@@ -1,19 +1,96 @@
-# Christmas by the Fire
+<div align="center">
 
-*A family carol sing-along.* A digital songbook for the TV: big ivory lyrics with gold guitar chords above the right syllables. It is a small static web app (React + TypeScript + Vite). There is no audio, server, account, tracking or network call. Every song is bundled, so after the first load it works offline.
+```
+                         .            *            .         __
+             *                       /.\               *    |==|
+                    .               /..'\           .       |==|
+                                    /'.'\                    ||
+      _______________________      /.''.'\                   ||
+     |  ___________________  |     /.'.'.\        ~ ~      _||_
+     | |      (    )       | |    /'.''.'.\     carols    /    \
+     | |     ) (  ) (      | |    /.'.'.'.\       ~ ~     \ () /
+     | |    (  ) \/ ( )    | |   /'.'.''.'.\              /    \
+     | |   _/\/\/\/\/\_    | |   ^^^^[_]^^^^             \____/
+     |_|__[____________]___|_|
+   ==============================================================
 
-## Run it
-
-You need Node 18 or newer.
-
-```bash
-npm install
-npm run dev        # http://localhost:5173 while you edit
-npm run build      # production build into dist/
-npm run preview    # serve dist/ at http://localhost:4173
+           C H R I S T M A S   B Y   T H E   F I R E
+                  ~ a family carol sing-along ~
 ```
 
-`dist/` is plain static files with relative paths, so it can be hosted anywhere: Vercel, Netlify, GitHub Pages, any web server, or opened from a local `npm run preview`. For Vercel, import the repository with the **Vite** preset (build `npm run build`, output `dist`). Nothing has been deployed, and no account has been created.
+**Big lyrics. Gold chords. One laptop, one TV, everyone singing.**
+
+![Songs](https://img.shields.io/badge/carols-19-F5CF78?style=flat-square&labelColor=10261F)
+![Public domain](https://img.shields.io/badge/songs-public%20domain-BECBC3?style=flat-square&labelColor=10261F)
+![Offline](https://img.shields.io/badge/works-offline-BECBC3?style=flat-square&labelColor=10261F)
+![No tracking](https://img.shields.io/badge/tracking-none-A6333F?style=flat-square&labelColor=10261F)
+![MIT](https://img.shields.io/badge/license-MIT-F5CF78?style=flat-square&labelColor=10261F)
+
+<img src="docs/images/performance-pages.png" alt="The Twelve Days of Christmas on the TV: large ivory lyrics with gold chords above the syllables, two verses side by side" width="860">
+
+</div>
+
+---
+
+## What it is
+
+**Christmas by the Fire** is a digital songbook for a living-room sing-along. Whoever plays guitar runs it on a laptop, and the family reads the lyrics on the TV through AirPlay or HDMI mirroring.
+
+- 🎄 **19 public-domain carols**, from *Silent Night* to *The Twelve Days of Christmas*, with chords placed above the right syllables
+- 🎸 **Guitar-friendly:** transpose to any key and set a capo; it shows "G shapes · Capo 2 · sounds in A" and favours easy open chords
+- 📖 **Pages that never cut a line:** each page holds whole verses and choruses, sized for the screen
+- 📜 **Or scroll mode,** with auto-scroll, a countdown so you can pick up the guitar, and adjustable speed
+- ⌨️ **Keyboard and clicker control:** arrows turn pages, Page Up/Down change songs, F for full screen
+- 📝 **Your setlist,** reordered and saved in the browser
+- 🔌 **No accounts, ads, audio, tracking or server.** Everything is bundled, so it keeps working if the Wi-Fi drops
+
+## Quick start
+
+You need [Node.js](https://nodejs.org) 18 or newer.
+
+```bash
+git clone https://github.com/bjonesdataliteracy/carol-chords.git
+cd carol-chords
+npm install
+npm run build
+npm run preview      # then open http://localhost:4173
+```
+
+Then mirror your screen to the TV, press **Start Singing**, and press **F** for full screen. That's it. 🎶
+
+> Editing songs? Use `npm run dev` (http://localhost:5173) to see changes as you save.
+
+## A look around
+
+<table>
+<tr>
+<td width="50%"><img src="docs/images/song-selection.png" alt="Song selection screen with Start Singing button, setlist and song library"><br><sub><b>Pick tonight's songs.</b> Reorder the setlist, search the library by title or lyric.</sub></td>
+<td width="50%"><img src="docs/images/performance-scroll.png" alt="Silent Night in scroll mode with a 'Scrolling in 4' countdown"><br><sub><b>Scroll mode.</b> Press play, get a countdown, then the lyrics roll at your speed.</sub></td>
+</tr>
+</table>
+
+<p align="center"><img src="docs/images/phone.png" alt="O Holy Night on a phone, lyrics wrapping neatly with chords above" width="260"><br><sub>It works on phones and tablets too.</sub></p>
+
+## The setlist
+
+|  | Traditional carols |  | Festive favorites |
+| --- | --- | --- | --- |
+| ✨ | Joy to the World | 🔔 | Jingle Bells |
+| ✨ | O Come, All Ye Faithful | 🔔 | Deck the Halls |
+| ✨ | Hark! The Herald Angels Sing | 🔔 | O Christmas Tree |
+| ✨ | Angels We Have Heard on High | 🔔 | We Wish You a Merry Christmas |
+| ✨ | The First Noel | 🔔 | The Twelve Days of Christmas |
+| ✨ | Away in a Manger | 🔔 | Auld Lang Syne |
+| ✨ | O Little Town of Bethlehem | 🔔 | Up on the Housetop |
+| ✨ | We Three Kings |  |  |
+| ✨ | God Rest Ye Merry, Gentlemen |  |  |
+| ✨ | Good King Wenceslas |  |  |
+| ✨ | O Holy Night |  |  |
+| ✨ | Silent Night |  |  |
+
+Keys, sources and edits for every song are listed in [Songs included](#songs-included) below and in [`src/data/catalog.json`](src/data/catalog.json).
+
+---
 
 ## Use it
 
@@ -57,6 +134,10 @@ Swiping left or right on a touch screen turns the page.
 4. If the text is too large or small on the TV, use **A / A** in the toolbar (or ⚙). The lyrics are sized from the window, so 1280×720 and 1920×1080 look the same, just sharper.
 
 The app does not cast by itself; it relies on the Mac's own mirroring.
+
+## Host it online (optional)
+
+`npm run build` makes plain static files in `dist/` with relative paths, so they work on any static host: Vercel, Netlify, GitHub Pages or any web server. On Vercel, import the repository with the **Vite** preset (build `npm run build`, output `dist`).
 
 ## Songs included
 
@@ -153,3 +234,15 @@ Results at the time of writing: all 107 unit tests pass, the build succeeds, and
 - **Songs left out:** The Holly and the Ivy, Go Tell It on the Mountain, I Saw Three Ships, Jolly Old St. Nicholas and Once in Royal David's City are not included, because their charts could not be verified with confidence.
 - **Offline:** the app is fully bundled, but it has no service worker. Offline means after it has loaded in an open tab (or via `npm run preview` on the Mac). It does not reopen from a cold browser start without a connection.
 - **Full screen:** Safari on iPhone does not support the Fullscreen API. There, **F** switches to a focus mode that hides the toolbar instead.
+
+## Contributing
+
+Song fixes and new public-domain carols are welcome. Follow [Add a song](#add-a-song), run `npm test`, and open a pull request. Please include where the chords came from, and only add songs that are public domain or that you have permission to share.
+
+## License
+
+The app code is released under the [MIT License](LICENSE), © 2026 Ben Jones. The songs are public domain. The chord charts based on [cardinote/christmas-chords-lyrics](https://github.com/cardinote/christmas-chords-lyrics) are used under its MIT License (© 2020 Cardinote Inc.). Full credits and notices are in [`src/data/THIRD_PARTY_NOTICES.md`](src/data/THIRD_PARTY_NOTICES.md).
+
+<div align="center">
+<sub>Made for singing together. Merry Christmas! 🎄🔥</sub>
+</div>
