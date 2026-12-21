@@ -1,0 +1,514 @@
+{
+  "upstream": {
+    "name": "cardinote/christmas-chords-lyrics",
+    "url": "https://github.com/cardinote/christmas-chords-lyrics",
+    "commit": "9d66c51ce7481a56de6b12ce314607e8060929b5",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2020 Cardinote Inc."
+  },
+  "defaultSetlist": [
+    "jingle-bells",
+    "deck-the-halls",
+    "o-christmas-tree",
+    "we-wish-you-a-merry-christmas",
+    "joy-to-the-world",
+    "o-come-all-ye-faithful",
+    "hark-the-herald-angels-sing",
+    "angels-we-have-heard-on-high",
+    "the-first-noel",
+    "away-in-a-manger",
+    "o-little-town-of-bethlehem",
+    "we-three-kings",
+    "god-rest-ye-merry-gentlemen",
+    "good-king-wenceslas",
+    "o-holy-night",
+    "silent-night",
+    "the-twelve-days-of-christmas",
+    "auld-lang-syne"
+  ],
+  "songs": [
+    {
+      "slug": "jingle-bells",
+      "title": "Jingle Bells",
+      "file": "songs/jingle-bells.cho",
+      "category": "Festive Favorites",
+      "key": "G",
+      "capo": 0,
+      "meter": "4/4",
+      "credits": {
+        "words": "James Lord Pierpont (1857)",
+        "music": "James Lord Pierpont (1857)",
+        "arrangement": "Chord chart from cardinote/christmas-chords-lyrics (MIT License, © 2020 Cardinote Inc.), reviewed and edited for this songbook"
+      },
+      "source": {
+        "name": "cardinote/christmas-chords-lyrics",
+        "url": "https://github.com/cardinote/christmas-chords-lyrics/blob/9d66c51ce7481a56de6b12ce314607e8060929b5/src/Jingle-Bells.txt",
+        "commit": "9d66c51ce7481a56de6b12ce314607e8060929b5",
+        "file": "src/Jingle-Bells.txt"
+      },
+      "rights": "Words and melody are in the public domain (first published before 1929; all authors and composers died more than 70 years ago). The upstream chord chart is used under the MIT License.",
+      "changes": [
+        "Tidied punctuation and line capitalisation; removed duplicated chord marks at the start of continuation lines.",
+        "Verse 3: restored “Just get a bobtailed bay” (Pierpont’s wording)."
+      ]
+    },
+    {
+      "slug": "deck-the-halls",
+      "title": "Deck the Halls",
+      "file": "songs/deck-the-halls.cho",
+      "category": "Festive Favorites",
+      "key": "D",
+      "capo": 0,
+      "meter": "4/4",
+      "credits": {
+        "words": "Traditional; English words adapted from Thomas Oliphant (1862)",
+        "music": "Traditional Welsh melody (“Nos Galan”)",
+        "arrangement": "Chord chart from cardinote/christmas-chords-lyrics (MIT License, © 2020 Cardinote Inc.), reviewed and edited for this songbook"
+      },
+      "source": {
+        "name": "cardinote/christmas-chords-lyrics",
+        "url": "https://github.com/cardinote/christmas-chords-lyrics/blob/9d66c51ce7481a56de6b12ce314607e8060929b5/src/Deck-the-Halls.txt",
+        "commit": "9d66c51ce7481a56de6b12ce314607e8060929b5",
+        "file": "src/Deck-the-Halls.txt"
+      },
+      "rights": "Words and melody are in the public domain (first published before 1929; all authors and composers died more than 70 years ago). The upstream chord chart is used under the MIT License.",
+      "changes": [
+        "Used the familiar American wording “Yuletide carol” and “Yuletide treasure” (upstream: “Christmas”)."
+      ]
+    },
+    {
+      "slug": "o-christmas-tree",
+      "title": "O Christmas Tree",
+      "file": "songs/o-christmas-tree.cho",
+      "category": "Festive Favorites",
+      "key": "G",
+      "capo": 0,
+      "meter": "3/4",
+      "credits": {
+        "words": "German words Ernst Anschütz (1824); traditional English translation",
+        "music": "Traditional German folk melody",
+        "arrangement": "Chord chart from cardinote/christmas-chords-lyrics (MIT License, © 2020 Cardinote Inc.), reviewed and edited for this songbook"
+      },
+      "source": {
+        "name": "cardinote/christmas-chords-lyrics",
+        "url": "https://github.com/cardinote/christmas-chords-lyrics/blob/9d66c51ce7481a56de6b12ce314607e8060929b5/src/O-Christmas-Tree.txt",
+        "commit": "9d66c51ce7481a56de6b12ce314607e8060929b5",
+        "file": "src/O-Christmas-Tree.txt"
+      },
+      "rights": "Words and melody are in the public domain (first published before 1929; all authors and composers died more than 70 years ago). The upstream chord chart is used under the MIT License.",
+      "changes": [
+        "Fixed a misplaced chord inside “Christmas” and doubled spaces.",
+        "Upstream credited Melchior Franck; credits now name the folk melody and Anschütz’s text.",
+        "Dropped upstream verse 4 (a less familiar translation) to keep the song a comfortable length."
+      ]
+    },
+    {
+      "slug": "we-wish-you-a-merry-christmas",
+      "title": "We Wish You a Merry Christmas",
+      "file": "songs/we-wish-you-a-merry-christmas.cho",
+      "category": "Festive Favorites",
+      "key": "G",
+      "capo": 0,
+      "meter": "3/4",
+      "credits": {
+        "words": "Traditional English (West Country)",
+        "music": "Traditional English",
+        "arrangement": "Chord chart from cardinote/christmas-chords-lyrics (MIT License, © 2020 Cardinote Inc.), reviewed and edited for this songbook"
+      },
+      "source": {
+        "name": "cardinote/christmas-chords-lyrics",
+        "url": "https://github.com/cardinote/christmas-chords-lyrics/blob/9d66c51ce7481a56de6b12ce314607e8060929b5/src/We-Wish-You-a-Merry-Christmas.txt",
+        "commit": "9d66c51ce7481a56de6b12ce314607e8060929b5",
+        "file": "src/We-Wish-You-a-Merry-Christmas.txt"
+      },
+      "rights": "Words and melody are in the public domain (first published before 1929; all authors and composers died more than 70 years ago). The upstream chord chart is used under the MIT License.",
+      "changes": [
+        "Chorus line 3 uses the traditional “Good tidings for Christmas” (upstream: “We wish you a merry Christmas”).",
+        "Fixed the chord placed inside “kin”.",
+        "Added a closing reprise of verse 1, as commonly sung."
+      ]
+    },
+    {
+      "slug": "joy-to-the-world",
+      "title": "Joy to the World",
+      "file": "songs/joy-to-the-world.cho",
+      "category": "Traditional Carols",
+      "key": "G",
+      "capo": 0,
+      "meter": "2/4",
+      "tune": "ANTIOCH",
+      "credits": {
+        "words": "Isaac Watts (1719)",
+        "music": "Arranged by Lowell Mason (1839), after Handel",
+        "arrangement": "Chord chart from cardinote/christmas-chords-lyrics (MIT License, © 2020 Cardinote Inc.), reviewed and edited for this songbook"
+      },
+      "source": {
+        "name": "cardinote/christmas-chords-lyrics",
+        "url": "https://github.com/cardinote/christmas-chords-lyrics/blob/9d66c51ce7481a56de6b12ce314607e8060929b5/src/Joy-to-the-World.txt",
+        "commit": "9d66c51ce7481a56de6b12ce314607e8060929b5",
+        "file": "src/Joy-to-the-World.txt"
+      },
+      "rights": "Words and melody are in the public domain (first published before 1929; all authors and composers died more than 70 years ago). The upstream chord chart is used under the MIT License.",
+      "changes": [
+        "Removed redundant chord marks on continuation lines; punctuation per standard hymnals."
+      ]
+    },
+    {
+      "slug": "o-come-all-ye-faithful",
+      "title": "O Come, All Ye Faithful",
+      "file": "songs/o-come-all-ye-faithful.cho",
+      "category": "Traditional Carols",
+      "key": "G",
+      "capo": 0,
+      "meter": "4/4",
+      "tune": "ADESTE FIDELES",
+      "credits": {
+        "words": "Latin hymn attributed to John Francis Wade (c. 1743)",
+        "translation": "Frederick Oakeley (1841) and others",
+        "music": "ADESTE FIDELES, attributed to John Francis Wade",
+        "arrangement": "Chord chart from cardinote/christmas-chords-lyrics (MIT License, © 2020 Cardinote Inc.), reviewed and edited for this songbook"
+      },
+      "source": {
+        "name": "cardinote/christmas-chords-lyrics",
+        "url": "https://github.com/cardinote/christmas-chords-lyrics/blob/9d66c51ce7481a56de6b12ce314607e8060929b5/src/O-Come-All-Ye-Faithful.txt",
+        "commit": "9d66c51ce7481a56de6b12ce314607e8060929b5",
+        "file": "src/O-Come-All-Ye-Faithful.txt"
+      },
+      "rights": "Words and melody are in the public domain (first published before 1929; all authors and composers died more than 70 years ago). The upstream chord chart is used under the MIT License.",
+      "changes": [
+        "Verse 3: restored “all glory in the highest” and aligned chords to the extra syllable.",
+        "Verse 3 line 2 and verse 4 line 3: moved cadence chords onto the right syllables (“a-bove”, “ap-pearing”, “Fa-ther”)."
+      ]
+    },
+    {
+      "slug": "hark-the-herald-angels-sing",
+      "title": "Hark! The Herald Angels Sing",
+      "file": "songs/hark-the-herald-angels-sing.cho",
+      "category": "Traditional Carols",
+      "key": "G",
+      "capo": 0,
+      "meter": "4/4",
+      "tune": "MENDELSSOHN",
+      "credits": {
+        "words": "Charles Wesley (1739), altered by George Whitefield and others",
+        "music": "Felix Mendelssohn (1840), adapted by William H. Cummings (1855)",
+        "arrangement": "Chord chart from cardinote/christmas-chords-lyrics (MIT License, © 2020 Cardinote Inc.), reviewed and edited for this songbook"
+      },
+      "source": {
+        "name": "cardinote/christmas-chords-lyrics",
+        "url": "https://github.com/cardinote/christmas-chords-lyrics/blob/9d66c51ce7481a56de6b12ce314607e8060929b5/src/Hark-The-Herald-Angels-Sing.txt",
+        "commit": "9d66c51ce7481a56de6b12ce314607e8060929b5",
+        "file": "src/Hark-The-Herald-Angels-Sing.txt"
+      },
+      "rights": "Words and melody are in the public domain (first published before 1929; all authors and composers died more than 70 years ago). The upstream chord chart is used under the MIT License.",
+      "changes": [
+        "Standard hymnal text: “Pleased as man with man to dwell”, “Sun of Righteousness”, “Born that man no more may die”, “Born to raise the sons of earth, Born to give them second birth”.",
+        "Moved the D chord in “Em-man-u-el” and “second” onto the matching syllable."
+      ]
+    },
+    {
+      "slug": "angels-we-have-heard-on-high",
+      "title": "Angels We Have Heard on High",
+      "file": "songs/angels-we-have-heard-on-high.cho",
+      "category": "Traditional Carols",
+      "key": "D",
+      "capo": 0,
+      "meter": "4/4",
+      "tune": "GLORIA",
+      "credits": {
+        "words": "Traditional French carol “Les Anges dans nos campagnes”",
+        "translation": "James Chadwick (1862)",
+        "music": "Traditional French melody",
+        "arrangement": "Chord chart from cardinote/christmas-chords-lyrics (MIT License, © 2020 Cardinote Inc.), reviewed and edited for this songbook"
+      },
+      "source": {
+        "name": "cardinote/christmas-chords-lyrics",
+        "url": "https://github.com/cardinote/christmas-chords-lyrics/blob/9d66c51ce7481a56de6b12ce314607e8060929b5/src/Angels-We-Have-Heard-on-High.txt",
+        "commit": "9d66c51ce7481a56de6b12ce314607e8060929b5",
+        "file": "src/Angels-We-Have-Heard-on-High.txt"
+      },
+      "rights": "Words and melody are in the public domain (first published before 1929; all authors and composers died more than 70 years ago). The upstream chord chart is used under the MIT License.",
+      "changes": [
+        "Rewrote the “Gloria” melisma as readable syllables (Glo - o - o … ri - a) with the upstream chords.",
+        "Moved the A chord in “in re-ply”; “heavenly song” (singular) per hymnals."
+      ]
+    },
+    {
+      "slug": "the-first-noel",
+      "title": "The First Noel",
+      "file": "songs/the-first-noel.cho",
+      "category": "Traditional Carols",
+      "key": "D",
+      "capo": 0,
+      "meter": "3/4",
+      "credits": {
+        "words": "Traditional English (Cornish) carol, printed 1823",
+        "music": "Traditional; harmonised by John Stainer (1871)",
+        "arrangement": "Chord chart from cardinote/christmas-chords-lyrics (MIT License, © 2020 Cardinote Inc.), reviewed and edited for this songbook; transposed from C to D for open chords"
+      },
+      "source": {
+        "name": "cardinote/christmas-chords-lyrics",
+        "url": "https://github.com/cardinote/christmas-chords-lyrics/blob/9d66c51ce7481a56de6b12ce314607e8060929b5/src/First-Noel.txt",
+        "commit": "9d66c51ce7481a56de6b12ce314607e8060929b5",
+        "file": "src/First-Noel.txt"
+      },
+      "rights": "Words and melody are in the public domain (first published before 1929; all authors and composers died more than 70 years ago). The upstream chord chart is used under the MIT License.",
+      "changes": [
+        "Transposed the chart from C to D (C→D, G→A, F→G, G7→A7) so it needs no F barre chord.",
+        "Marked the refrain as a chorus; “upon their knee”, “O'er Bethlehem” per common hymnals."
+      ]
+    },
+    {
+      "slug": "away-in-a-manger",
+      "title": "Away in a Manger",
+      "file": "songs/away-in-a-manger.cho",
+      "category": "Traditional Carols",
+      "key": "G",
+      "capo": 0,
+      "meter": "3/4",
+      "tune": "MUELLER (the familiar American tune)",
+      "credits": {
+        "words": "Anonymous (verses 1–2, 1885); verse 3 attributed to John T. McFarland (c. 1904)",
+        "music": "MUELLER, James R. Murray (1887)",
+        "arrangement": "Original guitar chart for this songbook, derived from the public-domain SATB hymn harmony and transposed from F to G"
+      },
+      "source": {
+        "name": "Original arrangement (no upstream chart)"
+      },
+      "references": [
+        {
+          "name": "Mutopia Project: “Mueller” SATB score (CC0), typeset by Steve Dunlop",
+          "url": "https://github.com/MutopiaProject/MutopiaProject/blob/master/ftp/MurrayJR/mueller/mueller.ly",
+          "note": "Harmony read from the four voice parts; nothing copied verbatim"
+        }
+      ],
+      "rights": "Words and melody are in the public domain (first published before 1929; all authors and composers died more than 70 years ago). The chord chart is original to this songbook.",
+      "notes": "This is the MUELLER tune sung in North America, not the British CRADLE SONG (Kirkpatrick)."
+    },
+    {
+      "slug": "o-little-town-of-bethlehem",
+      "title": "O Little Town of Bethlehem",
+      "file": "songs/o-little-town-of-bethlehem.cho",
+      "category": "Traditional Carols",
+      "key": "G",
+      "capo": 0,
+      "meter": "4/4",
+      "tune": "ST. LOUIS",
+      "credits": {
+        "words": "Phillips Brooks (1868)",
+        "music": "ST. LOUIS, Lewis H. Redner (1868)",
+        "arrangement": "Original guitar chart for this songbook, derived from the public-domain SATB hymn harmony and transposed from F to G"
+      },
+      "source": {
+        "name": "Original arrangement (no upstream chart)"
+      },
+      "references": [
+        {
+          "name": "Mutopia Project: “St. Louis” SATB score (CC0), typeset by Steve Dunlop",
+          "url": "https://github.com/MutopiaProject/MutopiaProject/blob/master/ftp/RednerLH/st_louis/st_louis.ly",
+          "note": "Harmony read from the four voice parts; two chromatic passing chords simplified for guitar"
+        }
+      ],
+      "rights": "Words and melody are in the public domain (first published before 1929; all authors and composers died more than 70 years ago). The chord chart is original to this songbook.",
+      "notes": "Tune ST. LOUIS (the usual American tune), not FOREST GREEN."
+    },
+    {
+      "slug": "we-three-kings",
+      "title": "We Three Kings",
+      "file": "songs/we-three-kings.cho",
+      "category": "Traditional Carols",
+      "key": "Em",
+      "capo": 0,
+      "meter": "3/4",
+      "tune": "KINGS OF ORIENT",
+      "credits": {
+        "words": "John Henry Hopkins Jr. (1857)",
+        "music": "John Henry Hopkins Jr. (1857)",
+        "arrangement": "Chord chart from cardinote/christmas-chords-lyrics (MIT License, © 2020 Cardinote Inc.), reviewed and edited for this songbook"
+      },
+      "source": {
+        "name": "cardinote/christmas-chords-lyrics",
+        "url": "https://github.com/cardinote/christmas-chords-lyrics/blob/9d66c51ce7481a56de6b12ce314607e8060929b5/src/We-Three-Kings.txt",
+        "commit": "9d66c51ce7481a56de6b12ce314607e8060929b5",
+        "file": "src/We-Three-Kings.txt"
+      },
+      "rights": "Words and melody are in the public domain (first published before 1929; all authors and composers died more than 70 years ago). The upstream chord chart is used under the MIT License.",
+      "changes": [
+        "Fixed “Breathes” typo; moved the final Em of several lines onto the last syllable (“a-gain”, “a-rise”, “Sac-ri-fice”)."
+      ]
+    },
+    {
+      "slug": "god-rest-ye-merry-gentlemen",
+      "title": "God Rest Ye Merry, Gentlemen",
+      "file": "songs/god-rest-ye-merry-gentlemen.cho",
+      "category": "Traditional Carols",
+      "key": "Em",
+      "capo": 0,
+      "meter": "4/4",
+      "credits": {
+        "words": "Traditional English carol (printed c. 1760)",
+        "music": "Traditional English melody",
+        "arrangement": "Chord chart from cardinote/christmas-chords-lyrics (MIT License, © 2020 Cardinote Inc.), reviewed and edited for this songbook"
+      },
+      "source": {
+        "name": "cardinote/christmas-chords-lyrics",
+        "url": "https://github.com/cardinote/christmas-chords-lyrics/blob/9d66c51ce7481a56de6b12ce314607e8060929b5/src/God-Rest-Ye-Merry-Gentlemen.txt",
+        "commit": "9d66c51ce7481a56de6b12ce314607e8060929b5",
+        "file": "src/God-Rest-Ye-Merry-Gentlemen.txt"
+      },
+      "rights": "Words and melody are in the public domain (first published before 1929; all authors and composers died more than 70 years ago). The upstream chord chart is used under the MIT License.",
+      "changes": [
+        "Verse 1 uses the familiar “Remember Christ our Saviour / Was born on Christmas Day” (upstream: “For Jesus Christ … upon this day”).",
+        "Verse 4: restored “kneeling down”.",
+        "Kept the upstream E-major ending on the final refrain."
+      ]
+    },
+    {
+      "slug": "good-king-wenceslas",
+      "title": "Good King Wenceslas",
+      "file": "songs/good-king-wenceslas.cho",
+      "category": "Traditional Carols",
+      "key": "G",
+      "capo": 0,
+      "meter": "4/4",
+      "tune": "TEMPUS ADEST FLORIDUM",
+      "credits": {
+        "words": "John Mason Neale (1853)",
+        "music": "TEMPUS ADEST FLORIDUM, Piae Cantiones (1582); arr. Thomas Helmore",
+        "arrangement": "Chord chart from cardinote/christmas-chords-lyrics (MIT License, © 2020 Cardinote Inc.), reviewed and edited for this songbook"
+      },
+      "source": {
+        "name": "cardinote/christmas-chords-lyrics",
+        "url": "https://github.com/cardinote/christmas-chords-lyrics/blob/9d66c51ce7481a56de6b12ce314607e8060929b5/src/Good-King-Wenceslas.txt",
+        "commit": "9d66c51ce7481a56de6b12ce314607e8060929b5",
+        "file": "src/Good-King-Wenceslas.txt"
+      },
+      "rights": "Words and melody are in the public domain (first published before 1929; all authors and composers died more than 70 years ago). The upstream chord chart is used under the MIT License.",
+      "changes": [
+        "Cleaned up the split final words (fu-el, foun-tain, wea-ther, cold-ly, bless-ing) so chords sit on each syllable."
+      ]
+    },
+    {
+      "slug": "o-holy-night",
+      "title": "O Holy Night",
+      "file": "songs/o-holy-night.cho",
+      "category": "Traditional Carols",
+      "key": "C",
+      "capo": 0,
+      "meter": "12/8",
+      "tune": "CANTIQUE DE NOËL",
+      "credits": {
+        "words": "Placide Cappeau (1843)",
+        "translation": "John Sullivan Dwight (1855)",
+        "music": "Adolphe Adam (1847)",
+        "arrangement": "Original guitar chart for this songbook"
+      },
+      "source": {
+        "name": "Original arrangement (no upstream chart)"
+      },
+      "rights": "Words and melody are in the public domain (first published before 1929; all authors and composers died more than 70 years ago). The chord chart is original to this songbook.",
+      "notes": "Includes Dwight's first verse and the verse beginning “Truly He taught us” (his third), the two most often sung. Written to the melody; chord placement was cross-checked against two independently posted lead sheets (used as reference only, nothing copied). The refrain uses C/G (a C chord with G in the bass) at the climaxes."
+    },
+    {
+      "slug": "silent-night",
+      "title": "Silent Night",
+      "file": "songs/silent-night.cho",
+      "category": "Traditional Carols",
+      "key": "G",
+      "capo": 0,
+      "meter": "6/8",
+      "tune": "STILLE NACHT",
+      "credits": {
+        "words": "Joseph Mohr (1816)",
+        "translation": "John Freeman Young (1859)",
+        "music": "Franz Xaver Gruber (1818)",
+        "arrangement": "Chord chart from cardinote/christmas-chords-lyrics (MIT License, © 2020 Cardinote Inc.), reviewed and edited for this songbook"
+      },
+      "source": {
+        "name": "cardinote/christmas-chords-lyrics",
+        "url": "https://github.com/cardinote/christmas-chords-lyrics/blob/9d66c51ce7481a56de6b12ce314607e8060929b5/src/Silent-Night.txt",
+        "commit": "9d66c51ce7481a56de6b12ce314607e8060929b5",
+        "file": "src/Silent-Night.txt"
+      },
+      "rights": "Words and melody are in the public domain (first published before 1929; all authors and composers died more than 70 years ago). The upstream chord chart is used under the MIT License.",
+      "changes": [
+        "No chord changes; punctuation only."
+      ]
+    },
+    {
+      "slug": "the-twelve-days-of-christmas",
+      "title": "The Twelve Days of Christmas",
+      "file": "songs/the-twelve-days-of-christmas.cho",
+      "category": "Festive Favorites",
+      "key": "D",
+      "capo": 0,
+      "meter": "4/4",
+      "credits": {
+        "words": "Traditional English",
+        "music": "Traditional; familiar tune as arranged by Frederic Austin (1909)",
+        "arrangement": "Chord chart from cardinote/christmas-chords-lyrics (MIT License, © 2020 Cardinote Inc.), reviewed and edited for this songbook"
+      },
+      "source": {
+        "name": "cardinote/christmas-chords-lyrics",
+        "url": "https://github.com/cardinote/christmas-chords-lyrics/blob/9d66c51ce7481a56de6b12ce314607e8060929b5/src/Twelve-Days-of-Christmas.txt",
+        "commit": "9d66c51ce7481a56de6b12ce314607e8060929b5",
+        "file": "src/Twelve-Days-of-Christmas.txt"
+      },
+      "rights": "Words and melody are in the public domain (first published before 1929; all authors and composers died more than 70 years ago). Frederic Austin died in 1952, so his 1909 setting is also out of copyright. The upstream chord chart is used under the MIT License.",
+      "changes": [
+        "Re-harmonised “a partridge in a pear tree” as G – D – A7 – D to match the melody (upstream: D – A7 – D).",
+        "“Five golden rings” (upstream: “five gold rings”); fixed “fourth” typo."
+      ]
+    },
+    {
+      "slug": "auld-lang-syne",
+      "title": "Auld Lang Syne",
+      "file": "songs/auld-lang-syne.cho",
+      "category": "Festive Favorites",
+      "key": "G",
+      "capo": 0,
+      "meter": "4/4",
+      "credits": {
+        "words": "Robert Burns (1788), anglicised",
+        "music": "Traditional Scottish melody",
+        "arrangement": "Chord chart from cardinote/christmas-chords-lyrics (MIT License, © 2020 Cardinote Inc.), reviewed and edited for this songbook"
+      },
+      "source": {
+        "name": "cardinote/christmas-chords-lyrics",
+        "url": "https://github.com/cardinote/christmas-chords-lyrics/blob/9d66c51ce7481a56de6b12ce314607e8060929b5/src/Auld-Lang-Syne.txt",
+        "commit": "9d66c51ce7481a56de6b12ce314607e8060929b5",
+        "file": "src/Auld-Lang-Syne.txt"
+      },
+      "rights": "Words and melody are in the public domain (first published before 1929; all authors and composers died more than 70 years ago). The upstream chord chart is used under the MIT License.",
+      "changes": [
+        "Added the D chord before the final G of each “auld lang syne” cadence.",
+        "Small syllable alignments (“a-bout”, “good-will”, “give's a hand”)."
+      ]
+    },
+    {
+      "slug": "up-on-the-housetop",
+      "title": "Up on the Housetop",
+      "file": "songs/up-on-the-housetop.cho",
+      "category": "Festive Favorites",
+      "key": "D",
+      "capo": 0,
+      "meter": "4/4",
+      "credits": {
+        "words": "Benjamin R. Hanby (1864)",
+        "music": "Benjamin R. Hanby (1864)",
+        "arrangement": "Chord chart from cardinote/christmas-chords-lyrics (MIT License, © 2020 Cardinote Inc.), reviewed and edited for this songbook; transposed from C to D for open chords"
+      },
+      "source": {
+        "name": "cardinote/christmas-chords-lyrics",
+        "url": "https://github.com/cardinote/christmas-chords-lyrics/blob/9d66c51ce7481a56de6b12ce314607e8060929b5/src/Up-on-the-Housetop.txt",
+        "commit": "9d66c51ce7481a56de6b12ce314607e8060929b5",
+        "file": "src/Up-on-the-Housetop.txt"
+      },
+      "rights": "Words and melody are in the public domain (first published before 1929; all authors and composers died more than 70 years ago). The upstream chord chart is used under the MIT License.",
+      "changes": [
+        "Transposed from C to D (C→D, F→G, G7→A7) to avoid the F barre chord.",
+        "Restored Hanby’s “All for the little ones' Christmas joys” and “shut her eyes”; removed an accidental double chorus after verse 1."
+      ]
+    }
+  ]
+}

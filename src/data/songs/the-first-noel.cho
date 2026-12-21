@@ -1,0 +1,61 @@
+# Source: cardinote/christmas-chords-lyrics src/First-Noel.txt (MIT), reviewed, edited and transposed from C to D. See catalog.json.
+{title: The First Noel}
+{subtitle: Traditional English carol, printed 1823 · arr. John Stainer, 1871}
+{key: D}
+
+{start_of_verse: Verse 1}
+The [D]first [A]Noel the [G]angels did [D]say
+Was to [G]certain poor [D]shepherds in [A7]fields as they [D]lay;
+In [D]fields where [A]they lay [G]keeping their [D]sheep,
+On a [G]cold winter's [D]night that [A7]was so [D]deep.
+{end_of_verse}
+
+{start_of_chorus: Refrain}
+No[D]el, No[A]el, No[G]el, No[D]el,
+[G]Born is the [D]King of [A7]Isra[D]el.
+{end_of_chorus}
+
+{start_of_verse: Verse 2}
+They [D]looked [A]up and [G]saw a [D]star
+Shining [G]in the [D]east, be[A7]yond them [D]far;
+And [D]to the [A]earth it [G]gave great [D]light,
+And [G]so it con[D]tinued both [A7]day and [D]night.
+{end_of_verse}
+
+{repeat: Refrain}
+
+{start_of_verse: Verse 3}
+And [D]by the [A]light of [G]that same [D]star
+Three [G]wise men [D]came from [A7]country [D]far;
+To [D]seek for a [A]King was [G]their in[D]tent,
+And to [G]follow the [D]star wher[A7]ever it [D]went.
+{end_of_verse}
+
+{repeat: Refrain}
+
+{start_of_verse: Verse 4}
+This [D]star drew [A]nigh to [G]the north[D]west,
+O'er [G]Bethle[D]hem it [A7]took its [D]rest,
+And [D]there it [A]did both [G]stop and [D]stay,
+Right [G]over the [D]place where [A7]Jesus [D]lay.
+{end_of_verse}
+
+{repeat: Refrain}
+
+{start_of_verse: Verse 5}
+Then [D]entered [A]in those [G]wise men [D]three,
+Full [G]reve[D]rently up[A7]on their [D]knee,
+And [D]offered [A]there, in [G]His pre[D]sence,
+Their [G]gold and [D]myrrh and [A7]frankin[D]cense.
+{end_of_verse}
+
+{repeat: Refrain}
+
+{start_of_verse: Verse 6}
+Then [D]let us [A]all with [G]one ac[D]cord
+Sing [G]praises [D]to our [A7]heavenly [D]Lord,
+That [D]hath made [A]heaven and [G]earth of [D]naught,
+And [G]with His [D]blood man[A7]kind hath [D]bought.
+{end_of_verse}
+
+{repeat: Refrain}

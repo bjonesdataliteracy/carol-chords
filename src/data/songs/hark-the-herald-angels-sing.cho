@@ -1,0 +1,46 @@
+# Source: cardinote/christmas-chords-lyrics src/Hark-The-Herald-Angels-Sing.txt (MIT), reviewed and edited. See catalog.json.
+{title: Hark! The Herald Angels Sing}
+{subtitle: Words Charles Wesley, 1739, alt. · Music Felix Mendelssohn, 1840, adapt. W. H. Cummings}
+{key: G}
+
+{start_of_verse: Verse 1}
+[G]Hark! the herald angels [D]sing,
+"[G]Glory [C]to the [G]new[D]born [G]King;
+[G]Peace on [D]earth, and [Em]mercy [G]mild,
+[Bm]God and [D]sinners [A7]recon[D]ciled!"
+[G]Joyful, all ye [D7]nations, [G]rise,
+[G]Join the triumph [D7]of the [G]skies;
+[C]With th'angelic host [E]pro[Am]claim,
+"[D]Christ is [G]born in Beth[D]le[G]hem!"
+{end_of_verse}
+
+{start_of_chorus: Refrain}
+[C]Hark! the herald an[E]gels [Am]sing,
+"[D]Glory [G]to the new[D]born [G]King!"
+{end_of_chorus}
+
+{start_of_verse: Verse 2}
+[G]Christ, by highest heaven a[D]dored;
+[G]Christ, the [C]ever[G]last[D]ing [G]Lord!
+[G]Late in [D]time be[Em]hold Him [G]come,
+[Bm]Offspring [D]of a [A7]Virgin's [D]womb.
+[G]Veiled in flesh the [D7]Godhead [G]see;
+[G]Hail th'incarnate [D7]Dei[G]ty,
+[C]Pleased as man with man [E]to [Am]dwell,
+[D]Jesus, [G]our Em[D]manu[G]el.
+{end_of_verse}
+
+{repeat: Refrain}
+
+{start_of_verse: Verse 3}
+[G]Hail the heaven-born Prince of [D]Peace!
+[G]Hail the [C]Sun of [G]Right[D]eous[G]ness!
+[G]Light and [D]life to [Em]all He [G]brings,
+[Bm]Risen with [D]healing [A7]in His [D]wings.
+[G]Mild He lays His [D7]glory [G]by,
+[G]Born that man no [D7]more may [G]die,
+[C]Born to raise the sons [E]of [Am]earth,
+[D]Born to [G]give them [D]second [G]birth.
+{end_of_verse}
+
+{repeat: Refrain}

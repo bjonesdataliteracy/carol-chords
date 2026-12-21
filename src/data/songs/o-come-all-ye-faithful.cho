@@ -1,0 +1,41 @@
+# Source: cardinote/christmas-chords-lyrics src/O-Come-All-Ye-Faithful.txt (MIT), reviewed and edited. See catalog.json.
+{title: O Come, All Ye Faithful}
+{subtitle: ADESTE FIDELES · attr. John Francis Wade · English Frederick Oakeley, 1841}
+{key: G}
+
+{start_of_verse: Verse 1}
+O [G]come, all ye [D]faithful, [G]joyful [C]and tri[D]umphant,
+O [Em]come ye, O [D]come ye to Beth[A]le[D]hem;
+[G]Come and be[C]hold [G]Him, [D]born the [Em]King of [D]angels;
+{end_of_verse}
+
+{start_of_chorus: Chorus}
+O [G]come, let us adore Him,
+O [G]come, let [C]us a[D]dore Him,
+O [C]come, let us a[D]dore [Em]Him,
+[G]Christ [D]the [G]Lord.
+{end_of_chorus}
+
+{start_of_verse: Verse 2}
+[G]God of [D]God, [G]Light [C]of [D]Light,
+[Em]Lo, He ab[D]hors not the Vir[A]gin's [D]womb;
+[G]Very [C]God, [G]be[D]gotten, [Em]not cre[D]ated;
+{end_of_verse}
+
+{repeat: Chorus}
+
+{start_of_verse: Verse 3}
+[G]Sing, choirs of [D]angels, [G]sing in [C]exul[D]tation,
+[Em]Sing, all ye [D]citizens of heaven [A]a[D]bove!
+[G]Glory to [C]God, [G]all [D]glory [Em]in the [D]highest;
+{end_of_verse}
+
+{repeat: Chorus}
+
+{start_of_verse: Verse 4}
+[G]Yea, Lord, we [D]greet Thee, [G]born this [C]happy [D]morning,
+[Em]Jesus, to [D]Thee be all glo[A]ry [D]given;
+[G]Word of the [C]Fa[G]ther, [D]now in [Em]flesh ap[D]pearing;
+{end_of_verse}
+
+{repeat: Chorus}
