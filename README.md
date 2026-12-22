@@ -1,32 +1,20 @@
 <div align="center">
 
-```
-                         .            *            .         __
-             *                       /.\               *    |==|
-                    .               /..'\           .       |==|
-                                    /'.'\                    ||
-      _______________________      /.''.'\                   ||
-     |  ___________________  |     /.'.'.\        ~ ~      _||_
-     | |      (    )       | |    /'.''.'.\     carols    /    \
-     | |     ) (  ) (      | |    /.'.'.'.\       ~ ~     \ () /
-     | |    (  ) \/ ( )    | |   /'.'.''.'.\              /    \
-     | |   _/\/\/\/\/\_    | |   ^^^^[_]^^^^             \____/
-     |_|__[____________]___|_|
-   ==============================================================
+<img src="docs/images/fireplace-banner.webp" alt="Pixel-art living room: Christmas by the Fire showing Silent Night with gold chords on a TV above a crackling fireplace, stockings, a decorated tree and presents" width="900">
 
-           C H R I S T M A S   B Y   T H E   F I R E
-                  ~ a family carol sing-along ~
-```
+# Christmas by the Fire
+
+*A family carol sing-along*
 
 **Big lyrics. Gold chords. One laptop, one TV, everyone singing.**
+
+### [▶&nbsp; Open the songbook](https://bjonesdataliteracy.github.io/carol-chords/)
 
 ![Songs](https://img.shields.io/badge/carols-19-F5CF78?style=flat-square&labelColor=10261F)
 ![Public domain](https://img.shields.io/badge/songs-public%20domain-BECBC3?style=flat-square&labelColor=10261F)
 ![Offline](https://img.shields.io/badge/works-offline-BECBC3?style=flat-square&labelColor=10261F)
 ![No tracking](https://img.shields.io/badge/tracking-none-A6333F?style=flat-square&labelColor=10261F)
 ![MIT](https://img.shields.io/badge/license-MIT-F5CF78?style=flat-square&labelColor=10261F)
-
-<img src="docs/images/performance-pages.png" alt="The Twelve Days of Christmas on the TV: large ivory lyrics with gold chords above the syllables, two verses side by side" width="860">
 
 </div>
 
@@ -46,6 +34,10 @@
 
 ## Quick start
 
+**Just want to sing?** Open **https://bjonesdataliteracy.github.io/carol-chords/** in Safari or Chrome. Nothing to install.
+
+**Want to run your own copy?**
+
 You need [Node.js](https://nodejs.org) 18 or newer.
 
 ```bash
@@ -61,6 +53,8 @@ Then mirror your screen to the TV, press **Start Singing**, and press **F** for 
 > Editing songs? Use `npm run dev` (http://localhost:5173) to see changes as you save.
 
 ## A look around
+
+<p align="center"><img src="docs/images/performance-pages.png" alt="The Twelve Days of Christmas on the TV: large ivory lyrics with gold chords above the syllables, two verses side by side" width="100%"><br><sub><b>On the TV.</b> Big ivory lyrics, gold chords above the right syllables, two verses side by side when they fit.</sub></p>
 
 <table>
 <tr>
@@ -137,7 +131,9 @@ The app does not cast by itself; it relies on the Mac's own mirroring.
 
 ## Host it online (optional)
 
-`npm run build` makes plain static files in `dist/` with relative paths, so they work on any static host: Vercel, Netlify, GitHub Pages or any web server. On Vercel, import the repository with the **Vite** preset (build `npm run build`, output `dist`).
+This repo publishes itself to GitHub Pages: `.github/workflows/deploy.yml` runs the tests, builds the app and deploys it every time `main` changes. To do the same on a fork, turn it on once under **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+
+`npm run build` makes plain static files in `dist/` with relative paths, so they also work on any other static host, such as Vercel, Netlify or your own web server.
 
 ## Songs included
 
@@ -178,7 +174,7 @@ Every chorus is written out in full wherever it is sung; there are no "repeat ch
 - **O Holy Night:** an original chart written for this songbook from the public-domain melody (Adam, 1847; English by John S. Dwight, 1855).
 - **References only, not bundled:** Bells Christmas Music and David Stone's lead sheets. The About panel links to them; none of their files are included.
 - **Rights:** all words and melodies are public domain. Song rights are kept separate from the code licence. The app code is MIT (`LICENSE`), and all third-party terms are in `src/data/THIRD_PARTY_NOTICES.md` (also served as `THIRD_PARTY_NOTICES.md`).
-- **Art and fonts:** the decorations are original inline SVG. Fonts are system fonts: Georgia for titles, the system sans-serif for lyrics. No web fonts are loaded.
+- **Art and fonts:** the pixel-art banner at the top of this README was made with Claude Design for this project. The decorations in the app are original inline SVG. Fonts are system fonts: Georgia for titles, the system sans-serif for lyrics. No web fonts are loaded.
 
 ## Add a song
 
@@ -244,5 +240,24 @@ Song fixes and new public-domain carols are welcome. Follow [Add a song](#add-a-
 The app code is released under the [MIT License](LICENSE), © 2026 Ben Jones. The songs are public domain. The chord charts based on [cardinote/christmas-chords-lyrics](https://github.com/cardinote/christmas-chords-lyrics) are used under its MIT License (© 2020 Cardinote Inc.). Full credits and notices are in [`src/data/THIRD_PARTY_NOTICES.md`](src/data/THIRD_PARTY_NOTICES.md).
 
 <div align="center">
+
+```
+                         .            *            .         __
+             *                       /.\               *    |==|
+                    .               /..'\           .       |==|
+                                    /'.'\                    ||
+      _______________________      /.''.'\                   ||
+     |  ___________________  |     /.'.'.\        ~ ~      _||_
+     | |      (    )       | |    /'.''.'.\     carols    /    \
+     | |     ) (  ) (      | |    /.'.'.'.\       ~ ~     \ () /
+     | |    (  ) \/ ( )    | |   /'.'.''.'.\              /    \
+     | |   _/\/\/\/\/\_    | |   ^^^^[_]^^^^             \____/
+     |_|__[____________]___|_|
+   ==============================================================
+
+           C H R I S T M A S   B Y   T H E   F I R E
+                  ~ a family carol sing-along ~
+```
+
 <sub>Made for singing together. Merry Christmas! 🎄🔥</sub>
 </div>
